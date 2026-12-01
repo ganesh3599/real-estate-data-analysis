@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
-df = pd.read_csv(r'C:\Ganesh_Projects\Python_projects\data.csv')
+df = pd.read_csv(r'C:\Ganesh_Projects\Python_projects\real-estate-data-analysis\data.csv')
 
 
 ## Data Cleaning
